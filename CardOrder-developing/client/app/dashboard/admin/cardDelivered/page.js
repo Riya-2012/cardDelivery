@@ -70,12 +70,24 @@ export default function AdminOrderList() {
 
     return (
         <div className="w-full max-w-6xl rounded-xl shadow-xl overflow-hidden">
-            <div className="flex justify-between items-center px-6 py-4">
-                <h2 className="text-white text-lg font-semibold">Card Delivered List</h2>
-                <div className="flex items-center gap-3">
-                    <Search value={searchTerm} onChange={(v) => { setSearchTerm(v); setCurrentPage(1); }} className="pl-8 pr-3 py-1.5 rounded-lg text-sm outline-none" />
-                </div>
-            </div>
+     <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-3 px-3 md:px-6 py-4">
+
+    <h2 className="text-white text-lg font-semibold text-center md:text-left">
+        Card Delivered List
+    </h2>
+
+    <div className="w-full md:w-[280px]">
+        <Search
+            value={searchTerm}
+            onChange={(v) => {
+                setSearchTerm(v);
+                setCurrentPage(1);
+            }}
+            className="w-full pl-8 pr-3 py-2 rounded-lg text-sm outline-none"
+        />
+    </div>
+
+</div>
 
             <div className="overflow-x-auto bg-white">
                 <table className="w-full text-sm">
@@ -89,6 +101,7 @@ export default function AdminOrderList() {
                             <th className="px-3 py-3 text-center">Status</th>
                         </tr>
                     </thead>
+                    
                     <tbody>
                         {loading ? (
                             <tr><td colSpan={7} className="text-center">Loading...</td></tr>
@@ -114,7 +127,7 @@ export default function AdminOrderList() {
                                     </button>
                                 </td>
                                 <td>{s.fullName || (s.createdBy ? `${s.createdBy.firstName} ${s.createdBy.lastName}` : (s.mobile ? `Customer (${s.mobile})` : 'System'))}</td>
-                                <td>{s.quantity}</td>
+                                <td>{s.quantity}</td> 
                                 <td>
                                     <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-green-200 text-green-800">
                                         {s.uiStatus || s.orderStatus || 'Order Generated'}

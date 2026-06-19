@@ -224,30 +224,41 @@ export default function ApprovalPendingPage() {
     const displayedPending = filteredPending.slice((currentPage - 1) * itemsPerPage, currentPage * itemsPerPage);
 
     return (
-        <div className="w-full max-w-6xl rounded-xl shadow-xl overflow-hidden">
+        <div className="w-full  rounded-xl shadow-xl overflow-hidden">
 
             {/* Header */}
-            <div className="flex justify-between items-center px-6 py-4">
-                <h2 className="text-white text-lg font-semibold">
-                    Approval Pending List
-                </h2>
+          <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-3 px-3 md:px-6 py-4">
 
-                <div className="flex items-center gap-6">
-                    <Search value={searchTerm} onChange={(v) => { setSearchTerm(v); setCurrentPage(1); }} className="px-3 py-1.5 rounded-lg text-sm outline-none ml-5" />
-                </div>
-            </div>
+    <h2 className="text-white text-lg font-semibold text-center md:text-left">
+        Approval Pending List
+    </h2>
+
+    <div className="w-full md:w-[280px]">
+        <Search
+            value={searchTerm}
+            onChange={(v) => {
+                setSearchTerm(v);
+                setCurrentPage(1);
+            }}
+            className="w-full px-3 py-2 rounded-lg text-sm outline-none"
+        />
+    </div>
+
+</div>
 
             {/* Table */}
-            <div className="overflow-x-auto bg-white">
-                <table className="w-full text-sm">
+            <div className="overflow-x-auto bg-white w-full">
+             <table className="min-w-[900px] w-full text-sm">
                     <thead className="button-gradient-reverse">
                         <tr>
-                            <th className="px-6 py-3 text-center">Design Name</th>
-                            <th className="px-6 py-3 text-center">Attached File</th>
-                            <th className="px-6 py-3 text-center">Card Type</th>
-                            <th className="px-6 py-3 text-center">Quantity</th>
-                            <th className="px-6 py-3 text-center">Status</th>
-                            <th className="px-6 py-3 text-center">Action</th>
+                       <th className="px-3 md:px-6 py-3 text-center whitespace-nowrap">
+    Design Name
+</th>
+                            <th className="px-3 md:px-6 py-3 text-center whitespace-nowrap">Attached File</th>
+                            <th className="px-3 md:px-6 py-3 text-center whitespace-nowrap">Card Type</th>
+                            <th className="px-3 md:px-6 py-3 text-center whitespace-nowrap">Quantity</th>
+                            <th className="px-3 md:px-6 py-3 text-center whitespace-nowrap">Status</th>
+                            <th className="px-3 md:px-6 py-3 text-center whitespace-nowrap">Action</th>
                         </tr>
                     </thead>
 

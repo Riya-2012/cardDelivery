@@ -62,7 +62,6 @@ export default function DashboardLayout({ children }) {
                 setShowProfileMenu(false);
             }
         };
-
         document.addEventListener("click", closeOnOutsideClick);
         return () => document.removeEventListener("click", closeOnOutsideClick);
     }, []);
@@ -106,7 +105,8 @@ export default function DashboardLayout({ children }) {
         <div className="min-h-screen bg-[var(--main-gradient)] flex">
             {/* ================= SIDEBAR ================= */}
             <aside
-                className={`${isSidebarCollapsed ? "w-20 p-4" : "w-62 p-6"
+                className={`${isSidebarCollapsed     ? "w-16 md:w-20 p-2 md:p-4"
+ : "w-62 p-6"
                     } bg-white shadow flex flex-col justify-between transition-all duration-300 min-h-screen`}
             >
 
@@ -352,7 +352,7 @@ export default function DashboardLayout({ children }) {
             </aside>
 
             {/* ================= MAIN CONTENT ================= */}
-            <main className="flex-1 py-2 px-8 relative transition-all duration-300">
+           <main className="flex-1 py-2 px-3 md:px-8 relative transition-all duration-300 overflow-hidden min-w-0">
                 <div className="flex items-center justify-between mb-4">
                     <button
                         onClick={() => setCollapsed(!collapsed)}
@@ -390,7 +390,10 @@ export default function DashboardLayout({ children }) {
                     </div>
                 </div>
 
-                {children}
+              <div className="w-full overflow-x-auto">
+        {children}
+    </div>
+
             </main>
 
             {/* Notification Panel */}

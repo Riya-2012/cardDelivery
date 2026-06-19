@@ -28,9 +28,17 @@ export default function Search({ value = "", onChange = null, placeholder = "Sea
     };
 
     return (
-        <div className="relative border border-white rounded-lg">
-            <input value={local} onChange={handle} placeholder={placeholder} className={className} />
-            <SearchIcon size={16} className="absolute left-2 top-2 text-white" />
-        </div>
-    );
+    <div className="relative border border-white rounded-lg w-full">
+        <input
+            value={local}
+            onChange={handle}
+            placeholder={placeholder}
+            className={`w-full ${className}`}
+        />
+        <SearchIcon
+            size={16}
+            className="absolute left-2 top-1/2 -translate-y-1/2 text-white"
+        />
+    </div>
+);
 }

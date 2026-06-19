@@ -280,16 +280,48 @@ export default function AdminOrderList() {
 
     return (
         <div className="w-full max-w-6xl rounded-xl shadow-xl overflow-hidden">
-            <div className="flex justify-between items-center px-6 py-4">
-                <h2 className="text-white text-lg font-semibold">Vendor Selected List</h2>
-                <div className="flex items-center gap-3">
-                    <Search value={searchTerm} onChange={(v) => { setSearchTerm(v); setCurrentPage(1); }} className="pl-8 pr-3 py-1.5 rounded-lg text-sm outline-none" />
-                    <button onClick={() => router.push('/dashboard/admin/adminOrders/addOrder')} className="button-gradient-reverse text-white text-sm px-4 py-1.5 rounded-lg">Add Card Order</button>
-                    <button onClick={downloadTableData} className="text-white hover:text-gray-200 transition" title="Download current page data">
-                        <Download size={24} />
-                    </button>
-                </div>
-            </div>
+       <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-3 px-3 md:px-6 py-4">
+
+    <h2 className="text-white text-lg font-semibold text-center md:text-left">
+        Vendor Selected List
+    </h2>
+
+    <div className="flex flex-col sm:flex-row w-full md:w-auto gap-2">
+
+        <div className="w-full sm:w-[250px]">
+            <Search
+                value={searchTerm}
+                onChange={(v) => {
+                    setSearchTerm(v);
+                    setCurrentPage(1);
+                }}
+                className="w-full pl-8 pr-3 py-2 rounded-lg text-sm outline-none"
+            />
+        </div>
+
+     <div className="flex items-center gap-2 w-full sm:w-auto">
+           <button
+            onClick={() =>
+                router.push("/dashboard/admin/adminOrders/addOrder")
+            }
+            className="button-gradient-reverse text-white text-sm px-4 py-2 rounded-lg w-full sm:w-auto whitespace-nowrap"
+        >
+            Add Card Order
+        </button>
+
+        <button
+            onClick={downloadTableData}
+            className="flex items-center justify-center text-white hover:text-gray-200 transition rounded-lg border border-white px-4 py-2 w-full sm:w-auto"
+            title="Download current page data"
+        >
+            <Download size={20} />
+        </button>
+        </div>
+
+    </div>
+
+</div>
+
 
             <div className="overflow-x-auto bg-white">
                 <table className="w-full text-sm">

@@ -58,14 +58,34 @@ export default function VendorListPage() {
     return (
         <div className="w-full max-w-6xl rounded-xl shadow-xl overflow-hidden">
             {/* Header */}
-            <div className="flex justify-between items-center px-6 py-4">
-                <h2 className="text-white text-lg font-semibold">Vendor List</h2>
+<div className="flex flex-col md:flex-row md:justify-between md:items-center gap-3 px-3 md:px-6 py-4">
 
-                <div className="flex items-center gap-3">
-                    <Search value={searchTerm} onChange={(v) => handleSearchChange(v)} className="pl-8 pr-3 py-1.5 rounded-lg text-sm outline-none" />
-                    <button onClick={() => router.push("/dashboard/admin/vendorList/addVendor")} className="button-gradient-reverse text-white text-sm px-4 py-1.5 rounded-lg">Add Vendor</button>
-                </div>
-            </div>
+    <h2 className="text-white text-lg font-semibold text-center md:text-left">
+        Vendor List
+    </h2>
+
+    <div className="flex flex-col sm:flex-row w-full md:w-auto gap-2">
+
+        <div className="w-full sm:w-[250px]">
+            <Search
+                value={searchTerm}
+                onChange={(v) => handleSearchChange(v)}
+                className="w-full pl-8 pr-3 py-2 rounded-lg text-sm outline-none"
+            />
+        </div>
+
+        <button
+            onClick={() =>
+                router.push("/dashboard/admin/vendorList/addVendor")
+            }
+            className="button-gradient-reverse text-white text-sm px-4 py-2 rounded-lg w-full sm:w-auto whitespace-nowrap"
+        >
+            Add Vendor
+        </button>
+
+    </div>
+
+</div>
 
             {/* Table */}
             <div className="overflow-x-auto bg-white">
