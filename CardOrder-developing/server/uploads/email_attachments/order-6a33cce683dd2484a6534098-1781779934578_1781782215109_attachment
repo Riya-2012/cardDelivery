@@ -1,0 +1,51 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20251104; t=1781780109; x=1782384909; dara=google.com;
+        h=mime-version:date:subject:to:from:references:message-id:from:to:cc
+         :subject:date:message-id:reply-to;
+        bh=4e9xbzkn1vYPafYPOSDJvmjYX5a8E3qBc2FXeAvyByg=;
+        b=DhwPlo3zdSvX/8lDxmpc2OkAYmMevI0TW3poQdIQziTdhQ2OYUID1Ceq1mputrPDEs
+         5tHmWDEAitbWNPuxFnyPgP9IsoTkvRRXljd5xo3TNS7wC2Qmbh5BIPA9UA63x+zNiTaw
+         78tMIlq9Ddnt1U92vknsDYEJ7TGyfqXSCoysQV89M8DAScDX+QZvky55QXscGt1tnvDA
+         JZo1yykDZ36Af6DqYgZPpHMgzKbCFscC0HjXvgIC/oBik6p9PnnXZ2TQABiCh8WfCyD6
+         erLXuJUvDTeGZ7WGpNXuOQM3XLufCjqfTXa3tp03d+smWAILNfOqQGaw6a/ifwR/L/Kc
+         a9ww==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20251104; t=1781780109; x=1782384909;
+        h=mime-version:date:subject:to:from:references:message-id:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=4e9xbzkn1vYPafYPOSDJvmjYX5a8E3qBc2FXeAvyByg=;
+        b=cqwyMa7RYJiLRrTcw5AK99dJiA/BeACoYiv1kIbFxddbtPzsEQ76uJAibCefXvSJS1
+         chKKZlcJHJSnnCvmZXjkhLA9BaYZHaibCFAf100e+VvC+s0NSALjSTXakx9Ml9vsJsbC
+         7TxslS/XkcHHNqW0PxmTbhhpf6BVTmDFLqYq+Vuwtoh32NLHDbRnI6V3OPKuWpftI5ds
+         gCtsG3Oj/kz6/7mapVeN7IATPVaDRkIODnRW7b+l+NXWbP1Rvo4qhNPOhafKXwq4SEDj
+         Hm4Gh6d8zf2MdxR954hwEwLXxEPOCmGcxmruuA999WGQ4EpUKvp4C14c3T6uiTHTvoFb
+         469Q==
+X-Gm-Message-State: AOJu0Yz9M1WvF0A4MarWopnqWqbIwseJxn31bYLpraQNllo61bSZNqhE
+	bKywsQRMfqFUUaOccoAquzTA30sqBGZ1DDKV6iJHmli36ejZs0xZI6F0XrANP/OaJWA=
+X-Gm-Gg: AfdE7cllShwlSCbfjqdXLuTlxTWLnrS4bJ6nKQfx7DNIhSbg/DY9JOYmyhivlLPew4P
+	WlgGCWYsI2SoLw5UtBUM/NJExosthMLpVA5h7WgQubkZXue9xeEyT9X6J8g6E5pthIwYFSvLnv8
+	Uh9/Qdyil3qnrXq2yCoTk4+BDIK1h1hm3InhlCd4HNI84iH/vg+qQro5aBcIoE9DSymie6PcGjZ
+	ziGNMNvTG7I7paKZxVyVZWy7tx4s5g6oO+0AYlUPkgmxOW2eauNepT0j7y/DH66TmO7tawKVhki
+	jfwuhdFgNl3pZ++yPDe8yClGU3c815VP2uDuCCJPh6zFIpqdA3al5wZ6YmuXV4MXrsFx0VBbZd3
+	IWivan/9lO9tivcHQX1p2LdXqm7E784ZmLI4JEgKwlZGKiGRskeIvZAc6NCBU7meytOHQpuJZBB
+	QFKj6TWP+ciwgft/3053IZPbzYoNaVT+MIKF+05jzGgd+fq2kSj+vPjvvaoiXmpiR4wwEIA+noI
+	+scq2/8r7y7ThYWk2IesVpnMFXC1CkQ+sKt6pUfXPiHZudQpxch6pdJ
+X-Received: by 2002:a17:90b:4a8d:b0:367:bf0c:54e9 with SMTP id 98e67ed59e1d1-37ce48b27c8mr3098456a91.21.1781780107862;
+        Thu, 18 Jun 2026 03:55:07 -0700 (PDT)
+Return-Path: <riyasharma150819@gmail.com>
+Received: from [127.0.0.1] ([122.180.30.117])
+        by smtp.gmail.com with ESMTPSA id 98e67ed59e1d1-37c521e76d1sm8939584a91.8.2026.06.18.03.54.51
+        for <riya28843@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Thu, 18 Jun 2026 03:55:06 -0700 (PDT)
+Message-ID:
+ <order-6a33cce683dd2484a6534098-1781779934578@cardproject.local>
+References:
+ <order-6a33cce683dd2484a6534098-1781779934578@cardproject.local>
+From: riyasharma150819@gmail.com
+To: riya28843@gmail.com
+Subject: Card Order Request - dashed (100 cards)
+Date: Thu, 18 Jun 2026 10:52:14 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="--_NmP-f3bcad3413b97b10-Part_1"
+
